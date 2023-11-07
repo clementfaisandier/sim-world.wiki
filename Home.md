@@ -7,6 +7,6 @@ So lots of working software (hopefully) and responding to changes in the plan as
 
 ## Table of Contents
 
-1) Product Idea
-2) Requirements
+1) [Product Idea](https://github.com/clementfaisandier/sim-world/wiki/Product-Idea)
+2) [Requirements](https://github.com/clementfaisandier/sim-world/wiki/Requirements)
 3) Components
